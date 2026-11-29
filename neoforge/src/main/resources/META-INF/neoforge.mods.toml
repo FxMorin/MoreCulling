@@ -45,7 +45,8 @@ config = "${mod_id}.neoforge.mixins.json"
 [[dependencies.${mod_id}]]
     modId="sodium"
     type="incompatible"
-    versionRange="[, 0.9.4)"
+    versionRange="[, 0.9.4-beta.1)"
+    reason="More culling deosn't work with versions of sodium below 0.9.4-beta.1, please update sodium or downgrade more culling"
     ordering="AFTER"
     side="BOTH"
 
