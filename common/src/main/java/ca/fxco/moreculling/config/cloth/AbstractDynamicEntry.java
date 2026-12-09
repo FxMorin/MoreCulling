@@ -117,8 +117,8 @@ public abstract class AbstractDynamicEntry<T> extends TooltipListEntry<T> {
     }
 
     @Override
-    public final void extractRenderState(GuiGraphicsExtractor drawContext, int index, int y, int x, int entryWidth, int entryHeight, int mouseX, int mouseY, boolean isHovered, float delta) {
-        super.extractRenderState(drawContext, index, y, x, entryWidth, entryHeight, mouseX, mouseY, isHovered, delta);
+    public final void extractRenderState(GuiGraphicsExtractor drawContext, int index, int y, int x, int entryWidth, int entryHeight, boolean isHovered) {
+        super.extractRenderState(drawContext, index, y, x, entryWidth, entryHeight, isHovered);
         this.resetButton.active = this.isEnabled() && this.isEditable() && this.getDefaultValue().isPresent() && !this.getDefaultValue().get().equals(this.getValue());
         this.resetButton.setY(y);
         this.mainWidget.active = this.isEnabled() && this.isEditable();
@@ -126,8 +126,8 @@ public abstract class AbstractDynamicEntry<T> extends TooltipListEntry<T> {
 
         this.onRender(drawContext, y, x, entryWidth, entryHeight);
 
-        this.resetButton.extractRenderState(drawContext, mouseX, mouseY, delta);
-        this.mainWidget.extractRenderState(drawContext, mouseX, mouseY, delta);
+        this.resetButton.extractRenderState(drawContext);
+        this.mainWidget.extractRenderState(drawContext);
     }
 
     // Create the main widget to use for this entry

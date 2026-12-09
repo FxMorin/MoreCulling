@@ -2,8 +2,6 @@ package ca.fxco.moreculling.mixin;
 
 import ca.fxco.moreculling.config.ModMenuConfig;
 import ca.fxco.moreculling.utils.CacheUtils;
-import com.mojang.logging.LogUtils;
-import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientLifecycleEvents;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.main.GameConfig;
 import net.minecraft.server.packs.resources.ReloadableResourceManager;

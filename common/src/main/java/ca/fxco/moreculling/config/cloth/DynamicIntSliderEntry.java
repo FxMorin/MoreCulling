@@ -40,7 +40,7 @@ public class DynamicIntSliderEntry extends AbstractDynamicEntry<Integer> {
     @Override
     public void setValue(Integer value) {
         if (!this.isLocked() && this.isEnabled()) {
-            ((Slider) this.mainWidget).setValue((double) (Mth.clamp(value, this.minimum, this.maximum) - this.minimum) / (double) Math.abs(this.maximum - this.minimum));
+            ((Slider) this.mainWidget).setValue((double) (Math.clamp(value, this.minimum, this.maximum) - this.minimum) / (double) Math.abs(this.maximum - this.minimum));
             value = Math.min(Math.max(value, this.minimum), this.maximum);
             super.setValue(value);
             ((Slider) this.mainWidget).updateMessage();

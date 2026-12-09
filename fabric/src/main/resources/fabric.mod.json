@@ -33,7 +33,7 @@
   "accessWidener" : "moreculling.classTweaker",
   "depends": {
     "fabricloader": ">=0.15.0",
-    "minecraft": ">=26.3",
+    "minecraft": ">=26.4",
     "java": ">=25",
     "cloth-config": ">=16.0.0"
   },
